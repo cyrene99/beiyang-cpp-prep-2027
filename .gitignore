@@ -1,0 +1,10 @@
+*.docx
+*.zip
+*.json
+.env*
+*.pem
+*.key
+.openai/
+node_modules/
+.DS_Store
+Thumbs.db
